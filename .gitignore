@@ -1,0 +1,32 @@
+# Local Python environments
+.venv/
+.venv-*/
+
+# Python runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tmp/
+
+# macOS metadata
+.DS_Store
+
+# Packaging build outputs
+packaging/build/
+packaging/dist/
+build/
+dist/
+*.egg-info/
+!packaging/*.spec
+
+# User-specific runtime settings
+src/labeling_tool/config/runtime_settings.json
+
+# Local development extensions
+plugins/
+
+# Model assets managed by the release
+src/labeling_tool/ml/models/.analysis_cache/
+src/labeling_tool/ml/models/*
+!src/labeling_tool/ml/models/model_manifest.json

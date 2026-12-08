@@ -1,0 +1,2 @@
+# Install the desktop application and its dependencies from pyproject.toml.
+.
