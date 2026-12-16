@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """PyQtGraph-backed stacked scalar metric timelines.
 
 The widget receives a ``MetricTimelineResult`` from

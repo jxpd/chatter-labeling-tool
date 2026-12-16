@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Shared annotation-selection rules for ML training.
 
 The GUI, preflight audit, immutable runner snapshot, and training engine all

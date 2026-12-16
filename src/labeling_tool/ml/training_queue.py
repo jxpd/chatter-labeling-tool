@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Persistent queue state for unattended, sequential ML training runs.
 
 The queue deliberately contains fully serialized :class:`TrainingRequest`

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Developer page showing the raw saved annotation JSON for the current file."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Signal correlation, entropy, and tooth-pass power used by prelabeling."""
 
 from __future__ import annotations

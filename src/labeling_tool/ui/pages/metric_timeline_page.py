@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Metric timeline page for time-contextual segment statistics.
 
 This page is the time-domain counterpart to the segment statistics panel: it

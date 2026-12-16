@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Contract tests for the ordered release feature schema."""
 
 from labeling_tool.ml.feature_catalog import (

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Validate and update the Labeling Tool CalVer release number."""
 
 from __future__ import annotations

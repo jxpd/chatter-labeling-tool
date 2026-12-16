@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Batched, reusable graphics for spindle/tooth harmonic guides.
 
 The frequency-guide service deliberately returns compact plot-independent data.

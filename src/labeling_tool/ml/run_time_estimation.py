@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Learned run-time estimates for training runs.
 
 A run spends its time in two very different phases: reading the measurements and

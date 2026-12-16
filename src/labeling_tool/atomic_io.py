@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Atomic file writes with optional backup of the previous file version.
 
 All writers follow the same crash-safe sequence: the payload is serialized

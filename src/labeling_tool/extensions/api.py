@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Stable, algorithm-neutral contracts for optional labeling-tool extensions.
 
 The public application deliberately owns only these small data contracts. An

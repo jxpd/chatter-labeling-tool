@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Resolve spindle RPM and tooth count for ML training measurements.
 
 The ML training and audit paths need a spindle RPM (to size the feature window

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """DB-friendly annotation JSON import/export for process/stability labels."""
 
 from __future__ import annotations

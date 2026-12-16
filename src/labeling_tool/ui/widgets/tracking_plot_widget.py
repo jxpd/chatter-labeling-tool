@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """PlotWidget with crosshair, coordinate, and overlay legend display."""
 
 from __future__ import annotations

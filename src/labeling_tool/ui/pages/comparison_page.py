@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Comparison page for the native Qt UI.
 
 The Comparison page lets the user compare multiple label sources side-by-side:

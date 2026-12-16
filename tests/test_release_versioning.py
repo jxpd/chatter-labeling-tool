@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Release-version invariants for the Labeling Tool."""
 
 from __future__ import annotations
@@ -28,10 +31,10 @@ PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_current_release_version_is_synchronized_and_valid() -> None:
-    assert __version__ == "2026.12.15.01"
+    assert __version__ == "2026.12.16.01"
     assert check_versions(PACKAGE_ROOT) == __version__
     assert read_versions(PACKAGE_ROOT) == (__version__, __version__)
-    assert read_lock_version(PACKAGE_ROOT) == "2026.12.15.1"
+    assert read_lock_version(PACKAGE_ROOT) == "2026.12.16.1"
 
 
 def test_calver_is_sortable_and_formats_artifact_date() -> None:

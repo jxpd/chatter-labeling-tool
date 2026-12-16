@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Trust and version gate for pickled ML model bundles.
 
 Pickle executes arbitrary code on load, and sklearn estimators silently

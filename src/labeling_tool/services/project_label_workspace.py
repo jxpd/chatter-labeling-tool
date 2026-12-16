@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Project-bound local label storage with stable project identifiers.
 
 The user chooses one label workspace. Each logical measurement project gets an

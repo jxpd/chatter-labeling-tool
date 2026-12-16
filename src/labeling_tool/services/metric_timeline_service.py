@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Build time-aligned metric traces for the interactive labeling UI.
 
 The segment statistics dialog answers a local question: "what is the value of

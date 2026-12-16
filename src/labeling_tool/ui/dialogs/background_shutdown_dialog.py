@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Small wait dialog shown when background tasks outlive the main window.
 
 The main window hides immediately on close; this dialog keeps the process

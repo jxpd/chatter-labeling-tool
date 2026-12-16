@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Tests for the run-time saving in the training path.
 
 A training run extracts every window once, and the analysis that follows it

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Tests for FFT zoom persistence and per-plot legend visibility settings."""
 
 from __future__ import annotations

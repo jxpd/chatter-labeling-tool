@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """GUI dialog for calibrating the air-cut baseline of a machine.
 
 Runs in a QThread so the UI does not block during calculation.

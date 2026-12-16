@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Transparent file-level compatibility checks for reference browsing.
 
 The labeling data contains only a small set of consistently available cutting

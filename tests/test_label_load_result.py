@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Status-model tests for saved-label loading and overwrite protection.
 
 Covers the agreed P0 behavior: unreadable, unsupported, mismatched, or

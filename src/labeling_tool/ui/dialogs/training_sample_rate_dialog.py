@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Explicit sample-rate confirmation for unresolved ML training inputs."""
 
 from __future__ import annotations

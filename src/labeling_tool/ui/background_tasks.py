@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Application-wide ownership of background QThread/worker pairs.
 
 PySide pitfall this module exists to prevent: a ``QThread`` or worker object

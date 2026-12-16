@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 import numpy as np
 from scipy.signal import detrend, butter, sosfilt
 from scipy.integrate import cumulative_trapezoid

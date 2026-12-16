@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Contracts and normalization for portable database/tool JSON exchange.
 
 Native annotations remain the editable workspace format. Database annotation

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Offscreen regression tests for FFT views and plot selection on the analysis page."""
 
 from __future__ import annotations

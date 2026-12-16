@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Non-interactive dataset reconstruction and feature-importance analysis.
 
 This module contains the computational part that used to be coupled to

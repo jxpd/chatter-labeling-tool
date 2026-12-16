@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Widgets and metric helpers for comparing multiple label sources.
 
 The comparison page uses these classes for source-agnostic views. The editable

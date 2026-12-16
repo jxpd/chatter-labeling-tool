@@ -24,5 +24,8 @@ includes it.
 For ML-assisted prelabeling, train or supply a compatible model separately.
 See [Annotation JSON](docs/annotation_json_format.md) for the label formats.
 
-Source code is licensed under [GPL-3.0-only](LICENSE). See
-[CITATION.cff](CITATION.cff) for citation details.
+Source code is licensed under [GPL-3.0-only](LICENSE).
+
+Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+
+See [CITATION.cff](CITATION.cff) for citation details.

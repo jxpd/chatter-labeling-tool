@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Serial/parallel equivalence tests for ML features and metric calculations."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Tests for label-file recovery: quarantine, backup restore, load-anyway."""
 
 from __future__ import annotations

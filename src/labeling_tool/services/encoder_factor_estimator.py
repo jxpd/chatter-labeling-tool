@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Estimate an encoder angle scale from forced vibration harmonics.
 
 The encoder factor is a multiplicative conversion from the raw encoder column

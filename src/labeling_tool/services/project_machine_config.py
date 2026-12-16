@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Project-local machine configuration keyed by canonical folder names.
 
 The dataset layout makes ``<project>/<machine>/<measurement>`` authoritative.

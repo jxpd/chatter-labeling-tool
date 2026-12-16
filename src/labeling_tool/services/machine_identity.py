@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Shared normalization for machine names used as persistent configuration keys.
 
 Machine-facing UI keeps the original display name. Persistent maps and bundle

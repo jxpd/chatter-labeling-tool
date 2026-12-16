@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Modal recovery dialog for unusable saved label files.
 
 Rendered on top of the pure recovery logic in ``io/label_recovery.py``: the

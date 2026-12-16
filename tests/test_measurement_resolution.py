@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Tests for RPM/tooth-count resolution used by ML training and the audit.
 
 Covers the precedence encoder > override > nominal > machine default for RPM,

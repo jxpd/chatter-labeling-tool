@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Machine-specific calibration for Air-Cut entry boundary snapping.
 
 The engagement baseline answers "what does air-cut look like for this

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """On-disk cache of ML feature matrices for fast repeat inference.
 
 The slow part of ``predict_labels_ml`` is feature extraction, not prediction or

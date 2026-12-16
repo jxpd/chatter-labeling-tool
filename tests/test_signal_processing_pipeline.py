@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Tests for the configurable ``apply_signal_processing`` pipeline.
 
 The key guarantee is that the standard position spec reproduces the historical

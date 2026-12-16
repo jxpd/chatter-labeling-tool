@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Signal Pipeline page: an interactive, view-only signal-processing explorer.
 
 The page has an editable pipeline (each step of the standard acceleration->position

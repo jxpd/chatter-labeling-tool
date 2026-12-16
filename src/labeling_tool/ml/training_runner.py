@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Out-of-process runner for ML training and permutation importance.
 
 The runner accepts one JSON request path and writes a JSON-lines protocol to

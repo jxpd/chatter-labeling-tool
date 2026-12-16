@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Build a fixed test split for comparing runs on different label sets.
 
 The split uses measurements that pass the selected file-tag policy for every

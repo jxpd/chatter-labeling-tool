@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Label schema for the two-track annotation model.
 
 The legacy tool used one flat label axis for both process context and chatter

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Restore, quarantine, and inspection operations for unusable label files.
 
 These helpers implement the recovery side of the label-load status model:

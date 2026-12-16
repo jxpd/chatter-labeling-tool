@@ -1,3 +1,6 @@
+# Copyright (C) 2026 RWTH Aachen University, Werkzeugmaschinenlabor WZL
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Reproducible rounding for extracted feature values.
 
 The FFT backend selects its SIMD path from the memory alignment of the buffers
